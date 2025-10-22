@@ -1,6 +1,4 @@
 import 'dart:io';
-import 'dart:math';
-
 import '../domain/quiz.dart';
 
 class QuizConsole {

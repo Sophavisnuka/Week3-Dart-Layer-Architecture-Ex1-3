@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'domain/quiz.dart';
 import 'ui/quiz_console.dart';
 
